@@ -4,19 +4,28 @@
   "description": "Automated X/Twitter poster using Bun + WebView2",
   "type": "module",
   "bin": {
-    "x-poster": "./dist/x_poster.js"
+    "x-poster": "src/x_poster.ts"
   },
   "scripts": {
-    "start": "bun run src/x_poster.ts"
+    "dev": "bun --hot run src/x_poster.ts",
+    "start": "bun run src/x_poster.ts",
+    "format": "prettier . --write"
   },
-  "keywords": ["x", "twitter", "poster", "automation"],
+  "keywords": [
+    "x",
+    "twitter",
+    "poster",
+    "automation"
+  ],
   "author": "involvex",
   "license": "MIT",
   "dependencies": {
     "webview-bun": "^2.4.0"
   },
   "devDependencies": {
+    "@involvex/prettier-config": "^0.0.5",
     "@types/bun": "latest",
+    "prettier": "^3.9.4",
     "typescript": "^5.0.0"
   }
 }
