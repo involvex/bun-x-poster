@@ -1,0 +1,22 @@
+{
+  "name": "@involvex/bun-x-poster",
+  "version": "1.0.0",
+  "description": "Automated X/Twitter poster using Bun + WebView2",
+  "type": "module",
+  "bin": {
+    "x-poster": "./dist/x_poster.js"
+  },
+  "scripts": {
+    "start": "bun run src/x_poster.ts"
+  },
+  "keywords": ["x", "twitter", "poster", "automation"],
+  "author": "involvex",
+  "license": "MIT",
+  "dependencies": {
+    "webview-bun": "^2.4.0"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.0.0"
+  }
+}
