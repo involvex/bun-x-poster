@@ -1,0 +1,13 @@
+diff --git a/src/webview.ts b/src/webview.ts
+index f2b59283454d38a71e9f75f1a752ab44152d409c..82d730a94a4eabcbd722ccd55d83e12569167503 100644
+--- a/src/webview.ts
++++ b/src/webview.ts
+@@ -25,7 +25,7 @@ export const enum SizeHint {
+ 
+ /** An instance of a webview window.*/
+ export class Webview {
+-  #handle: Pointer | null = null;
++  #handle: Pointer | bigint | null = null;
+   #callbacks: Map<string, JSCallback> = new Map();
+ 
+   /** **UNSAFE**: Highly unsafe API, beware!

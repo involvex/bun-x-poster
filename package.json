@@ -23,9 +23,13 @@
     "webview-bun": "^2.4.0"
   },
   "devDependencies": {
-    "@involvex/prettier-config": "^0.0.5",
+    "@involvex/prettier-config": "^0.0.6",
     "@types/bun": "latest",
-    "prettier": "^3.9.4",
+    "@types/node": "^26.6.11",
+    "prettier": "^3.10.2",
     "typescript": "^5.0.0"
+  },
+  "patchedDependencies": {
+    "webview-bun@2.4.0": "patches/webview-bun@2.4.0.patch"
   }
 }
